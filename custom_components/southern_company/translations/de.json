@@ -1,0 +1,40 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Dienst ist bereits eingerichtet",
+            "reauth_successful": "Erneute Anmeldung erfolgreich",
+            "reconfigure_successful": "Neukonfiguration erfolgreich"
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "invalid_auth": "Ungültige Zugangsdaten",
+            "unknown": "Unerwarteter Fehler",
+            "email_validation_required": "Bestätige deine E-Mail-Adresse unter {email_validation_url} und versuche es erneut."
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "password": "Passwort",
+                    "username": "Benutzername",
+                    "account_type": "Kontotyp"
+                }
+            },
+            "reauth_confirm": {
+                "data": {
+                    "password": "Passwort",
+                    "username": "Benutzername",
+                    "account_type": "Kontotyp"
+                }
+            },
+            "reconfigure": {
+                "title": "Zugangsdaten aktualisieren",
+                "description": "Ändere den Benutzernamen oder das Passwort für die Anmeldung der Integration oder beides.",
+                "data": {
+                    "password": "Passwort",
+                    "username": "Benutzername",
+                    "account_type": "Kontotyp"
+                }
+            }
+        }
+    }
+}
